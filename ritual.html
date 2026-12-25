@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow Identity | ÉLORA</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="header"></div>
+<main>
+<section class="page-hero">
+<p class="eyebrow">A JOURNEY OF SELF-DISCOVERY</p>
+<h1>Discover Your Glow.</h1>
+<p>A little insight into the beauty routine you might enjoy.</p>
+</section>
+
+<section class="section">
+<div class="container center">
+<p class="eyebrow">THE ÉLORA EXPERIENCE</p>
+<h2 class="section-title">Your skin. Your preferences. Your ritual.</h2>
+<p class="section-description">Answer three simple questions and discover a general beauty routine inspired by your choices.</p>
+
+<div class="ritual-wrap">
+<div class="quiz-progress"><span id="quizProgress"></span></div>
+
+<div id="quizSteps">
+<div class="quiz-step active">
+<p class="eyebrow">QUESTION 01 / 03</p>
+<h2>How does your skin usually feel?</h2>
+<p>Choose the description that feels closest to your everyday experience.</p>
+<div class="quiz-options">
+<button class="quiz-option" data-question="skin" data-answer="dry">Dry or tight</button>
+<button class="quiz-option" data-question="skin" data-answer="oily">Oily or shiny</button>
+<button class="quiz-option" data-question="skin" data-answer="combination">Combination</button>
+<button class="quiz-option" data-question="skin" data-answer="balanced">Balanced or normal</button>
+</div>
+</div>
+
+<div class="quiz-step">
+<p class="eyebrow">QUESTION 02 / 03</p>
+<h2>What is your beauty priority?</h2>
+<p>Choose the experience you would like your routine to focus on.</p>
+<div class="quiz-options">
+<button class="quiz-option" data-question="goal" data-answer="hydration">Hydration</button>
+<button class="quiz-option" data-question="goal" data-answer="glow">A fresh-looking glow</button>
+<button class="quiz-option" data-question="goal" data-answer="comfort">Comfort and simplicity</button>
+<button class="quiz-option" data-question="goal" data-answer="routine">Everyday maintenance</button>
+</div>
+</div>
+
+<div class="quiz-step">
+<p class="eyebrow">QUESTION 03 / 03</p>
+<h2>What kind of routine do you prefer?</h2>
+<p>Tell us how you like to spend your everyday self-care time.</p>
+<div class="quiz-options">
+<button class="quiz-option" data-question="time" data-answer="simple">Simple and minimal</button>
+<button class="quiz-option" data-question="time" data-answer="detailed">A more detailed ritual</button>
+</div>
+</div>
+
+<div class="quiz-navigation">
+<button class="btn btn-light" id="quizBack">← BACK</button>
+<button class="btn" id="quizNext">CONTINUE →</button>
+</div>
+</div>
+
+<div class="quiz-result" id="quizResult">
+<p class="eyebrow">YOUR PERSONAL BEAUTY NOTE</p>
+<h2 id="resultTitle">Your Ritual, Your Way</h2>
+<p id="resultText"></p>
+<div class="result-routine" id="resultRoutine"></div>
+<p>Introduce new products gradually and discontinue anything that irritates your skin.</p>
+<a href="shop.html" class="btn">Explore The Collection →</a>
+<br><br>
+<button class="btn btn-light" id="restartQuiz">RESTART EXPERIENCE</button>
+</div>
+</div>
+
+<p style="font-size:11px;color:#858477;margin-top:20px">This quiz is for general beauty inspiration only. It does not diagnose skin conditions or replace professional dermatological advice.</p>
+</div>
+</section>
+</main>
+<div id="footer"></div>
+<script src="script.js"></script>
+</body>
+</html>

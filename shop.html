@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Collection | ÉLORA</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="header"></div>
+<main>
+<section class="page-hero">
+<p class="eyebrow">CURATED FOR YOUR EVERYDAY</p>
+<h1>The Collection</h1>
+<p>Discover the essentials that make your routine yours.</p>
+</section>
+
+<section class="section">
+<div class="container">
+<div class="center">
+<p class="eyebrow">EXPLORE OUR WORLD</p>
+<h2 class="section-title">Find your favourites.</h2>
+<p class="section-description">Thoughtfully selected skincare, makeup and beauty essentials.</p>
+</div>
+
+<div class="shop-controls">
+<div class="filter-list">
+<button class="filter-btn active" data-category="All">All</button>
+<button class="filter-btn" data-category="Skincare">Skincare</button>
+<button class="filter-btn" data-category="Makeup">Makeup</button>
+<button class="filter-btn" data-category="Cosmetics">Cosmetics</button>
+</div>
+<input type="search" id="shopSearch" placeholder="Search products...">
+<select id="sortProducts">
+<option value="default">Sort by: Featured</option>
+<option value="low">Price: Low to High</option>
+<option value="high">Price: High to Low</option>
+</select>
+</div>
+
+<p id="shopCount" class="eyebrow" style="margin-top:30px"></p>
+<div class="product-grid" id="shopProducts"></div>
+</div>
+</section>
+
+<section class="intro-strip">
+<div class="container">
+<p class="eyebrow">A MORE PERSONAL EXPERIENCE</p>
+<h2>Not sure where to begin?<br>Find your <span>beauty ritual.</span></h2>
+<a href="ritual.html" class="btn" style="margin-top:20px">Take The Glow Quiz →</a>
+</div>
+</section>
+</main>
+<div id="footer"></div>
+<script src="script.js"></script>
+</body>
+</html>
